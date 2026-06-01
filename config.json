@@ -1,0 +1,42 @@
+{
+  "widget": {
+    "miniText": "Your Music, Your Taste",
+    "previewText": "",
+    "activityText": "",
+    "layout": {
+      "fieldCount": 6
+    },
+    "fields": [
+      {
+        "label": "Top Track",
+        "value": "Satu Bulan",
+        "iconUrl": null
+      },
+      {
+        "label": "Top Artist",
+        "value": "Bernadya",
+        "iconUrl": null
+      },
+      {
+        "label": "Track Played",
+        "value": "2543",
+        "iconUrl": null
+      },
+      {
+        "label": "Listen Time",
+        "value": "420h 7m",
+        "iconUrl": null
+      },
+      {
+        "label": "Like Song",
+        "value": "99",
+        "iconUrl": null
+      },
+      {
+        "label": "Member Since",
+        "value": "August 2, 2022",
+        "iconUrl": null
+      }
+    ]
+  }
+}
