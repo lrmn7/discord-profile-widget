@@ -1,0 +1,17 @@
+{
+  "name": "discord-profile-widget",
+  "version": "1.0.0",
+  "description": "a custom discord profile widget that lets you display whatever you want.",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js"
+  },
+  "author": "lrmn7",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.0",
+    "dotenv": "^16.4.5"
+  }
+}
